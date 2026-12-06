@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Krishi
 
-<!--
-**Krishi-dev02/Krishi-dev02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student in Bengaluru, focused on SOC operations and securing AI systems.
 
-Here are some ideas to get you started:
+## What I'm building
+- **[SilverTongue](https://github.com/Krishi-dev02/silvertongue):** open-source lab to learn LLM attacks (prompt injection and more) by hacking local chatbots. No API keys.
+- **[AetherSOC](https://github.com/Krishi-dev02/AetherSOC):** a fully local, AI-powered security operations center with MITRE ATT&CK mapping.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python, FastAPI, JavaScript, Bash, Linux, AWS, Ollama, OpenCV, Docker, GitHub Actions
+
+## Contact
+[LinkedIn](https://linkedin.com/in/krishi-baraiya02) | krishiasus02@gmail.com
+
+Currently looking for a cybersecurity internship.
